@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Contact Center Implementation & Migration | YashSphere AI</title>
+    <meta name="description" content="Implement or migrate to Amazon Connect or Microsoft Dynamics 365 Contact Center with YashSphere AI. Book a demo today.">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/19ff9cfc-1ffe-4530-aca2-330ea4f04caa.png" alt="YashSphere AI Logo" class="logo">
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#amazon-connect" class="nav-link">Amazon Connect</a>
+                    <a href="#dynamics-365" class="nav-link">Dynamics 365 CC</a>
+                    <a href="#migrations" class="nav-link">Migrations</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#blog" class="nav-link">Blog</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-cta">
+                    <button class="btn btn--primary" onclick="showContact()">Book a Demo</button>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <h1>Cloud Contact Centers, Supercharged by AI</h1>
+                            <p>Design, migrate, and optimize with Amazon Connect or Microsoft Dynamics 365 Contact Center—no more IVR purgatory.</p>
+                            <div class="hero-actions">
+                                <button class="btn btn--primary" onclick="showContact()">Book a demo</button>
+                                <button class="btn btn--secondary" onclick="showContact()">Free migration assessment</button>
+                            </div>
+                        </div>
+                        <div class="hero-image">
+                            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/00ac157c-ba9b-4d12-b5a8-ffbcf48aea3f.png" alt="Contact center dashboard showing omnichannel capabilities">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Cards -->
+            <section class="products-section">
+                <div class="container">
+                    <h2>Choose Your Platform</h2>
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <h3>Amazon Connect</h3>
+                            <ul>
+                                <li>AI-included pricing</li>
+                                <li>Omnichannel flexibility</li>
+                                <li>Scale in minutes</li>
+                                <li>AWS-native resilience</li>
+                            </ul>
+                            <button class="btn btn--primary" onclick="navigateTo('amazon-connect')">Learn More</button>
+                        </div>
+                        <div class="product-card">
+                            <h3>Dynamics 365 Contact Center</h3>
+                            <ul>
+                                <li>Copilot-first intelligence</li>
+                                <li>365 & Teams integration</li>
+                                <li>Unified routing</li>
+                                <li>Enterprise-grade security</li>
+                            </ul>
+                            <button class="btn btn--primary" onclick="navigateTo('dynamics-365')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Outcomes -->
+            <section class="outcomes-section">
+                <div class="container">
+                    <h2>Proven Results</h2>
+                    <div class="outcomes-grid">
+                        <div class="outcome-card">
+                            <div class="outcome-value">35%</div>
+                            <div class="outcome-label">Faster Resolution</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-value">+18 pts</div>
+                            <div class="outcome-label">Higher CSAT</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-value">-22%</div>
+                            <div class="outcome-label">Lower AHT</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-value">-30%</div>
+                            <div class="outcome-label">Cost-to-Serve</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How We Work -->
+            <section class="how-we-work">
+                <div class="container">
+                    <h2>How We Work</h2>
+                    <div class="timeline">
+                        <div class="timeline-step">
+                            <div class="step-number">1</div>
+                            <h3>Discover</h3>
+                            <p>We audit your current setup and map your ideal CX journey</p>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-number">2</div>
+                            <h3>Design</h3>
+                            <p>Architecture, flows, and integrations tailored to your ecosystem</p>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-number">3</div>
+                            <h3>Implement</h3>
+                            <p>Phased rollout with zero-downtime migration</p>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-number">4</div>
+                            <h3>Optimize</h3>
+                            <p>Continuous improvement with managed services</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Integrations -->
+            <section class="integrations">
+                <div class="container">
+                    <h2>Seamless Integrations</h2>
+                    <div class="integration-logos">
+                        <div class="integration-logo">Salesforce</div>
+                        <div class="integration-logo">HubSpot</div>
+                        <div class="integration-logo">Zendesk</div>
+                        <div class="integration-logo">Freshdesk</div>
+                        <div class="integration-logo">WhatsApp</div>
+                        <div class="integration-logo">Microsoft 365</div>
+                        <div class="integration-logo">Power Platform</div>
+                        <div class="integration-logo">Service Hub</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Case Studies -->
+            <section class="case-studies">
+                <div class="container">
+                    <h2>Success Stories</h2>
+                    <div class="case-study-carousel">
+                        <div class="case-study-slides" id="caseStudySlides">
+                            <div class="case-study-slide active">
+                                <h3>EcomCo</h3>
+                                <p>20% drop in cart-abandon calls</p>
+                            </div>
+                            <div class="case-study-slide">
+                                <h3>HealthPrime</h3>
+                                <p>HIPAA-secure telehealth triage in 8 weeks</p>
+                            </div>
+                            <div class="case-study-slide">
+                                <h3>FinGo</h3>
+                                <p>Saved $1.2M annually via AI self-service</p>
+                            </div>
+                        </div>
+                        <div class="carousel-dots" id="caseStudyDots"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="testimonials">
+                <div class="container">
+                    <h2>What Our Clients Say</h2>
+                    <div class="testimonial-carousel">
+                        <div class="testimonial-slides" id="testimonialSlides">
+                            <div class="testimonial-slide active">
+                                <blockquote>"Their team migrated us with zero downtime—our agents didn't miss a beat."</blockquote>
+                                <cite>Samantha R., CX Director, Retail</cite>
+                            </div>
+                            <div class="testimonial-slide">
+                                <blockquote>"We went from legacy hardware to full AI routing in 90 days. Unreal."</blockquote>
+                                <cite>Luis M., IT Lead, Fintech</cite>
+                            </div>
+                            <div class="testimonial-slide">
+                                <blockquote>"Fewer phone trees, more first-contact resolutions—that's the YashSphere difference."</blockquote>
+                                <cite>Priya G., COO, Logistics</cite>
+                            </div>
+                        </div>
+                        <div class="carousel-dots" id="testimonialDots"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="faq">
+                <div class="container">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <button class="faq-question">How long does a typical migration take?</button>
+                            <div class="faq-answer">
+                                <p>SMB pilots run 4-6 weeks; enterprise roll-outs average 12-16 weeks.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Are Amazon Connect and Dynamics compliant with GDPR and SOC2?</button>
+                            <div class="faq-answer">
+                                <p>Yes—both platforms meet rigorous security and compliance standards.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Which ecosystems do you integrate with?</button>
+                            <div class="faq-answer">
+                                <p>We specialize in AWS and Microsoft stacks plus leading CRMs like Salesforce, HubSpot, and Zendesk.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">How do you price projects?</button>
+                            <div class="faq-answer">
+                                <p>Value-based—transparent deliverables with phased milestones and optional managed services.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Amazon Connect Page -->
+        <section id="amazon-connect" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Amazon Connect Implementation</h1>
+                    <p>AWS's cloud-native contact center built for scalability, AI, and pay-as-you-go economics.</p>
+                </div>
+
+                <div class="product-overview">
+                    <div class="overview-content">
+                        <h2>Why Amazon Connect?</h2>
+                        <p>Amazon Connect is AWS's cloud-native contact center built for scalability, AI, and pay-as-you-go economics. Perfect for organizations wanting to scale fast with AWS-native reliability.</p>
+                        
+                        <div class="outcomes-grid">
+                            <div class="outcome-item">Higher CSAT</div>
+                            <div class="outcome-item">Lower AHT</div>
+                            <div class="outcome-item">Self-service containment</div>
+                            <div class="outcome-item">Agent productivity</div>
+                        </div>
+                    </div>
+                    <div class="overview-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6955f2b9-8a65-4d57-b1fc-559b93d29c80.png" alt="Modern contact center agents delivering exceptional customer service">
+                    </div>
+                </div>
+
+                <div class="capabilities">
+                    <h2>Core Capabilities</h2>
+                    <div class="capabilities-grid">
+                        <div class="capability-card">
+                            <h3>Omnichannel routing</h3>
+                            <p>Seamless voice, chat, email, and messaging</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Visual IVR & call flows</h3>
+                            <p>Drag-and-drop flow builder</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Contact Lens analytics</h3>
+                            <p>AI-powered conversation insights</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Agent assist</h3>
+                            <p>Real-time guidance and recommendations</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Lex bots</h3>
+                            <p>Natural language understanding</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>CRM integrations</h3>
+                            <p>Seamless data flow with your existing tools</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="implementation-steps">
+                    <h2>Our Implementation Approach</h2>
+                    <div class="steps-timeline">
+                        <div class="step">Discover</div>
+                        <div class="step">Design</div>
+                        <div class="step">Pilot</div>
+                        <div class="step">Cutover</div>
+                        <div class="step">Optimize</div>
+                    </div>
+                </div>
+
+                <div class="pricing-banner">
+                    <div class="pricing-content">
+                        <h3>Ready to get started?</h3>
+                        <p>Starting from $5k for SMB pilots</p>
+                        <div class="pricing-actions">
+                            <button class="btn btn--primary" onclick="showContact()">Book a Demo</button>
+                            <button class="btn btn--secondary" onclick="showContact()">Free Migration Assessment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamics 365 Page -->
+        <section id="dynamics-365" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Microsoft Dynamics 365 Contact Center</h1>
+                    <p>A Copilot-first solution delivering AI-driven service across channels.</p>
+                </div>
+
+                <div class="product-overview">
+                    <div class="overview-content">
+                        <h2>Why Dynamics 365 Contact Center?</h2>
+                        <p>Microsoft Dynamics 365 Contact Center is a Copilot-first solution delivering AI-driven service across channels. Ideal for Microsoft-first organizations seeking deep integration.</p>
+                        
+                        <div class="outcomes-grid">
+                            <div class="outcome-item">Higher FCR</div>
+                            <div class="outcome-item">CSAT uplift</div>
+                            <div class="outcome-item">Operational efficiency</div>
+                        </div>
+                    </div>
+                    <div class="overview-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/6955f2b9-8a65-4d57-b1fc-559b93d29c80.png" alt="Modern contact center agents delivering exceptional customer service">
+                    </div>
+                </div>
+
+                <div class="capabilities">
+                    <h2>Core Capabilities</h2>
+                    <div class="capabilities-grid">
+                        <div class="capability-card">
+                            <h3>Unified routing</h3>
+                            <p>Intelligent omnichannel distribution</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Copilot IVR & chat</h3>
+                            <p>AI-powered conversational experiences</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Case management</h3>
+                            <p>Complete customer service lifecycle</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Knowledge</h3>
+                            <p>AI-driven knowledge base</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>WFM</h3>
+                            <p>Workforce management and optimization</p>
+                        </div>
+                        <div class="capability-card">
+                            <h3>Analytics</h3>
+                            <p>Power BI integration for insights</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ms-advantages">
+                    <h2>Microsoft Stack Advantages</h2>
+                    <div class="advantage-cards">
+                        <div class="advantage-card">
+                            <h3>Deep 365 & Teams integration</h3>
+                            <p>Seamless collaboration and data flow</p>
+                        </div>
+                        <div class="advantage-card">
+                            <h3>Power Platform extensibility</h3>
+                            <p>Custom workflows and automations</p>
+                        </div>
+                        <div class="advantage-card">
+                            <h3>Enterprise security/compliance</h3>
+                            <p>Built-in governance and compliance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-banner">
+                    <div class="pricing-content">
+                        <h3>Ready to get started?</h3>
+                        <p>Starting from $7k for SMB pilots</p>
+                        <div class="pricing-actions">
+                            <button class="btn btn--primary" onclick="showContact()">Book a Demo</button>
+                            <button class="btn btn--secondary" onclick="showContact()">Free Migration Assessment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Migrations Page -->
+        <section id="migrations" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Legacy to Cloud Contact Center Migrations</h1>
+                    <p>Risk-free migration from on-premise to Amazon Connect or Dynamics 365 Contact Center</p>
+                </div>
+
+                <div class="migration-timeline">
+                    <h2>Our Phased Migration Plan</h2>
+                    <div class="timeline-vertical">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">1</div>
+                            <div class="timeline-content">
+                                <h3>Discovery</h3>
+                                <p>Audit current infrastructure and requirements</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">2</div>
+                            <div class="timeline-content">
+                                <h3>Design</h3>
+                                <p>Architecture planning and integration mapping</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">3</div>
+                            <div class="timeline-content">
+                                <h3>Pilot</h3>
+                                <p>Test with a small group before full rollout</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">4</div>
+                            <div class="timeline-content">
+                                <h3>Cutover</h3>
+                                <p>Seamless transition with zero downtime</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker">5</div>
+                            <div class="timeline-content">
+                                <h3>Optimize</h3>
+                                <p>Continuous improvement and support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="risk-management">
+                    <h2>Risk Management</h2>
+                    <div class="risk-cards">
+                        <div class="risk-card">
+                            <h3>Rollback Strategy</h3>
+                            <p>Full contingency plans for safe rollback if needed</p>
+                        </div>
+                        <div class="risk-card">
+                            <h3>Data & Recording Migration</h3>
+                            <p>Secure transfer of historical data and recordings</p>
+                        </div>
+                        <div class="risk-card">
+                            <h3>Business Continuity</h3>
+                            <p>Zero-downtime migration with parallel operations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compliance-badges">
+                    <h2>Compliance & Security</h2>
+                    <div class="badges">
+                        <div class="badge">GDPR</div>
+                        <div class="badge">SOC2</div>
+                        <div class="badge">HIPAA</div>
+                    </div>
+                </div>
+
+                <div class="timeline-expectations">
+                    <h2>Timeline Expectations</h2>
+                    <div class="timeline-cards">
+                        <div class="timeline-card">
+                            <h3>SMB</h3>
+                            <p>4-6 weeks for basic implementations</p>
+                        </div>
+                        <div class="timeline-card">
+                            <h3>Enterprise</h3>
+                            <p>12-16 weeks for complex migrations</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="migration-cta">
+                    <h3>Ready to Plan Your Migration?</h3>
+                    <button class="btn btn--primary" onclick="showContact()">Get My Migration Plan</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Page -->
+        <section id="pricing" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Transparent Pricing</h1>
+                    <p>Choose the right tier for your project scale and complexity</p>
+                </div>
+
+                <div class="pricing-tiers">
+                    <div class="tier-card">
+                        <div class="tier-header">
+                            <h3>Launch</h3>
+                            <div class="tier-price">$10k</div>
+                        </div>
+                        <ul class="tier-features">
+                            <li>SMB pilots</li>
+                            <li>Single queue</li>
+                            <li>Standard reporting</li>
+                        </ul>
+                        <button class="btn btn--primary" onclick="showContact()">Get Started</button>
+                    </div>
+                    <div class="tier-card featured">
+                        <div class="tier-header">
+                            <h3>Scale</h3>
+                            <div class="tier-price">$25k</div>
+                        </div>
+                        <ul class="tier-features">
+                            <li>Multi-queue</li>
+                            <li>Analytics</li>
+                            <li>Basic WFM</li>
+                        </ul>
+                        <button class="btn btn--primary" onclick="showContact()">Get Started</button>
+                    </div>
+                    <div class="tier-card">
+                        <div class="tier-header">
+                            <h3>Enterprise</h3>
+                            <div class="tier-price">$50k</div>
+                        </div>
+                        <ul class="tier-features">
+                            <li>Omnichannel</li>
+                            <li>Advanced WFM/QA</li>
+                            <li>Complex integrations</li>
+                        </ul>
+                        <button class="btn btn--primary" onclick="showContact()">Get Started</button>
+                    </div>
+                </div>
+
+                <div class="addons">
+                    <h2>Add-ons</h2>
+                    <div class="addon-grid">
+                        <div class="addon-item">Advanced analytics</div>
+                        <div class="addon-item">Custom IVR</div>
+                        <div class="addon-item">Custom bots</div>
+                        <div class="addon-item">Premium support</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>About YashSphere AI</h1>
+                    <p>Our mission: simpler, smarter, resilient customer experience</p>
+                </div>
+
+                <div class="mission">
+                    <h2>Our Mission</h2>
+                    <p>We believe customer experience should be simple, intelligent, and resilient. No more phone trees, no more frustrated customers, no more overwhelmed agents. Just smooth, AI-powered interactions that work.</p>
+                </div>
+
+                <div class="approach">
+                    <h2>Our Approach</h2>
+                    <div class="approach-grid">
+                        <div class="approach-step">
+                            <h3>Diagnose</h3>
+                            <p>We audit your current CX pain points and opportunities</p>
+                        </div>
+                        <div class="approach-step">
+                            <h3>Design</h3>
+                            <p>Custom architecture tailored to your business needs</p>
+                        </div>
+                        <div class="approach-step">
+                            <h3>Implement</h3>
+                            <p>Phased rollout with zero-downtime migration</p>
+                        </div>
+                        <div class="approach-step">
+                            <h3>Optimize</h3>
+                            <p>Continuous improvement with managed services</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certifications">
+                    <h2>Certifications & Partners</h2>
+                    <div class="cert-badges">
+                        <div class="cert-badge">AWS Partner</div>
+                        <div class="cert-badge">Microsoft Partner</div>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <h3>Ready to transform your CX?</h3>
+                    <button class="btn btn--primary" onclick="showContact()">Talk to an Expert</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Page -->
+        <section id="blog" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Contact Center Best Practices</h1>
+                    <p>Guides and insights on Amazon Connect, Dynamics 365 Contact Center, IVR, and omnichannel routing</p>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <h3>Amazon Connect Migration Checklist</h3>
+                        <p>Your step-by-step guide to a risk-free leap into AWS.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Dynamics 365 Contact Center Best Practices</h3>
+                        <p>Boost CSAT with Copilot-powered workflows.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Omnichannel Routing Playbook</h3>
+                        <p>Route every customer to the right agent—first time, every time.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>IVR Design Patterns that Reduce AHT</h3>
+                        <p>Stop the 'Press 9 for more options' madness.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>WFM Quick Start for Growing Teams</h3>
+                        <p>Get forecasting and scheduling running in a week.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Analytics that Move CSAT</h3>
+                        <p>Metrics that actually matter—and how to act on them.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                </div>
+
+                <div class="newsletter">
+                    <h3>Stay Updated</h3>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn--primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>Let's Talk</h1>
+                    <p>Ready to transform your contact center? We're here to help you every step of the way.</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-form-section">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company *</label>
+                                <input type="text" id="company" name="company" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="interest" class="form-label">Primary Interest</label>
+                                <select id="interest" name="interest" class="form-control">
+                                    <option value="">Select an option</option>
+                                    <option value="amazon-connect">Amazon Connect</option>
+                                    <option value="dynamics-365">Dynamics 365 Contact Center</option>
+                                    <option value="migration">Migration Services</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="demo-scheduler">
+                            <h3>Book a Demo</h3>
+                            <p>Schedule a personalized demo to see how we can transform your contact center.</p>
+                            <div class="scheduler-placeholder">
+                                <p>Demo scheduling widget would be embedded here</p>
+                            </div>
+                        </div>
+                        <div class="map-placeholder">
+                            <h3>Our Location</h3>
+                            <div class="map-container">
+                                <p>Interactive map would be embedded here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YashSphere AI</h3>
+                    <p>Cloud contact centers, supercharged by AI</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Solutions</h4>
+                    <ul>
+                        <li><a href="#amazon-connect">Amazon Connect</a></li>
+                        <li><a href="#dynamics-365">Dynamics 365 CC</a></li>
+                        <li><a href="#migrations">Migrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 YashSphere AI. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Privacy and Terms (Hidden by default) -->
+    <section id="privacy" class="page legal-page">
+        <div class="container">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: August 2025</p>
+            <h2>Information We Collect</h2>
+            <p>We collect information you provide directly to us, such as when you fill out our contact forms, request demos, or subscribe to our newsletter.</p>
+            <h2>How We Use Your Information</h2>
+            <p>We use the information we collect to respond to your inquiries, provide our services, and improve our offerings.</p>
+            <h2>Information Sharing</h2>
+            <p>We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in this policy.</p>
+            <h2>Contact Us</h2>
+            <p>If you have questions about this Privacy Policy, please contact us.</p>
+        </div>
+    </section>
+
+    <section id="terms" class="page legal-page">
+        <div class="container">
+            <h1>Terms of Service</h1>
+            <p>Last updated: August 2025</p>
+            <h2>Acceptance of Terms</h2>
+            <p>By accessing and using this website, you accept and agree to be bound by the terms and provision of this agreement.</p>
+            <h2>Use License</h2>
+            <p>Permission is granted to temporarily download one copy of the materials on YashSphere AI's website for personal, non-commercial transitory viewing only.</p>
+            <h2>Disclaimer</h2>
+            <p>The materials on YashSphere AI's website are provided on an 'as is' basis. YashSphere AI makes no warranties, expressed or implied.</p>
+            <h2>Limitations</h2>
+            <p>In no event shall YashSphere AI or its suppliers be liable for any damages arising out of the use or inability to use the materials on YashSphere AI's website.</p>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
